@@ -1,0 +1,25 @@
+@use '../styles/variables' as *;
+
+// Board block
+.board {
+  width: 100%;
+  max-width: fit-content;
+  background: linear-gradient(180deg, $color-board-blue, $color-board-blue-dark);
+  padding: $spacing-sm;
+  border-radius: $radius-lg;
+  display: grid;
+  grid-template-rows: repeat(var(--board-rows, 6), $cell-size);
+  grid-template-columns: repeat(var(--board-cols, 7), $cell-size);
+  gap: $spacing-xs;
+  box-shadow: $shadow-inset;
+  margin: 0 auto;
+
+  // Mobile
+  @media (max-width: $breakpoint-mobile) {
+    grid-template-rows: repeat(var(--board-rows, 6), $cell-size-mobile);
+    grid-template-columns: repeat(var(--board-cols, 7), $cell-size-mobile);
+    gap: 4px;
+    padding: $spacing-xs;
+    border-radius: $radius-md;
+  }
+}

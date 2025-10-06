@@ -1,0 +1,57 @@
+// Color variables
+$color-bg: #f3f6fb;
+$color-bg-gradient: #e9eef6;
+$color-card: #ffffff;
+$color-board-blue: #0b4f8a;
+$color-board-blue-dark: #0a3a66;
+$color-hole: #07314d;
+$color-accent: #ffd700;
+$color-text-primary: #10243a;
+$color-text-secondary: #617385;
+$color-text-tertiary: #6b7a86;
+
+// Player colors
+$color-red-light: #ff5252;
+$color-red-dark: #cc0000;
+$color-yellow-light: #ffd94d;
+$color-yellow-dark: #ffb300;
+$color-green-light: #4eef51;
+$color-green-dark: #23bf25;
+
+// Spacing
+$spacing-xs: 8px;
+$spacing-sm: 12px;
+$spacing-md: 16px;
+$spacing-lg: 20px;
+$spacing-xl: 24px;
+
+// Border radius
+$radius-sm: 6px;
+$radius-md: 8px;
+$radius-lg: 10px;
+$radius-xl: 12px;
+$radius-round: 50%;
+
+// Shadows
+$shadow-sm: 0 6px 14px rgba(113, 217, 48, 0.12);
+$shadow-md: 0 6px 18px rgba(2, 24, 44, 0.06);
+$shadow-lg: 0 8px 30px rgba(33, 47, 76, 0.08);
+$shadow-inset: inset 0 -8px 30px rgba(3, 18, 44, 0.25);
+
+// Transitions
+$transition-fast: 120ms ease;
+$transition-medium: 360ms cubic-bezier(0.22, 1, 0.36, 1);
+
+// Sizes
+$cell-size: 64px;
+$hole-size: 56px;
+$disc-size: 48px;
+
+// Mobile sizes
+$cell-size-mobile: 40px;
+$hole-size-mobile: 35px;
+$disc-size-mobile: 30px;
+
+// Breakpoints
+$breakpoint-tablet: 768px;
+$breakpoint-mobile: 600px;

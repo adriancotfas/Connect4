@@ -1,6 +1,48 @@
-# Getting Started with Create React App
+# Connect 4 Game
+
+A fully-featured Connect 4 game built with React and TypeScript, featuring responsive design, game state persistence, and comprehensive testing.
+
+## Features
+
+- ✅ Two-player gameplay with alternating turns
+- ✅ Undo functionality to revert moves
+- ✅ Game state persistence with localStorage (survives browser reload)
+- ✅ Win detection (horizontal, vertical, and diagonal)
+- ✅ Responsive design (mobile, tablet, and desktop)
+- ✅ Modern SCSS with BEM naming convention
+- ✅ React Context API for state management
+- ✅ Comprehensive test suite
+
+## Tech Stack
+
+- React 18 with TypeScript
+- SCSS with modern `@use` syntax
+- React Testing Library
+- CSS Grid for responsive layout
+- localStorage for persistence
+
+## Getting Started
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+
+### Prerequisites
+
+- Node.js (v16 or higher)
+- npm or yarn
+
+### Installation
+
+```bash
+npm install
+```
+
+### CRACO Configuration
+
+This project uses [CRACO](https://craco.js.org/) (Create React App Configuration Override) to customize the webpack configuration without ejecting. Specifically, it configures sass-loader to use the modern Sass API (`api: 'modern'`), which eliminates the Dart Sass 2.0 legacy API deprecation warnings.
+
+**Configuration file**: `craco.config.js`
+
+All SCSS files use the modern `@use` syntax instead of deprecated `@import`.
 
 ## Available Scripts
 

@@ -1,0 +1,67 @@
+@use '../styles/variables' as *;
+
+// Disc block
+.disc {
+  width: $disc-size;
+  height: $disc-size;
+  border-radius: $radius-round;
+  box-shadow: 0 6px 10px rgba(2, 24, 44, 0.32);
+  display: inline-block;
+
+  // Modifiers for player colors
+  &--red {
+    background: linear-gradient(180deg, $color-red-light, $color-red-dark);
+  }
+
+  &--yellow {
+    background: linear-gradient(180deg, $color-yellow-light, $color-yellow-dark);
+  }
+
+  // State modifiers
+  &--winner {
+    box-shadow: 0 0 0 6px rgba(255, 215, 0, 0.2), 0 8px 18px rgba(255, 215, 0, 0.18);
+    transform: scale(1.08);
+  }
+
+  &--falling {
+    animation: dropIn $transition-medium;
+  }
+
+  // Mobile
+  @media (max-width: $breakpoint-mobile) {
+    width: $disc-size-mobile;
+    height: $disc-size-mobile;
+    box-shadow: 0 3px 6px rgba(2, 24, 44, 0.32);
+
+    &--winner {
+      box-shadow: 0 0 0 3px rgba(255, 215, 0, 0.2), 0 4px 10px rgba(255, 215, 0, 0.18);
+      transform: scale(1.05);
+    }
+  }
+}
+
+// Animation
+@keyframes dropIn {
+  from {
+    transform: translateY(-160px) scale(0.9);
+    opacity: 0.9;
+  }
+  to {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
+// Mobile animation (shorter distance)
+@media (max-width: $breakpoint-mobile) {
+  @keyframes dropIn {
+    from {
+      transform: translateY(-100px) scale(0.9);
+      opacity: 0.9;
+    }
+    to {
+      transform: translateY(0) scale(1);
+      opacity: 1;
+    }
+  }
+}

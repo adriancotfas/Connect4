@@ -1,0 +1,45 @@
+@use '../styles/variables' as *;
+
+// Cell block
+.cell {
+  width: $cell-size;
+  height: $cell-size;
+  border-radius: $radius-round;
+  background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.04), transparent 25%), $color-board-blue;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform $transition-fast, box-shadow $transition-fast;
+
+  &:hover {
+    transform: translateY(-4px);
+  }
+
+  &__hole {
+    width: $hole-size;
+    height: $hole-size;
+    border-radius: $radius-round;
+    // hollow ring: transparent center, visible ring at the edge
+    background: radial-gradient(circle, rgba(0, 0, 0, 0) 76%, $color-hole 77%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+  }
+
+  // Mobile
+  @media (max-width: $breakpoint-mobile) {
+    width: $cell-size-mobile;
+    height: $cell-size-mobile;
+
+    &:hover {
+      transform: translateY(-2px);
+    }
+
+    &__hole {
+      width: $hole-size-mobile;
+      height: $hole-size-mobile;
+    }
+  }
+}

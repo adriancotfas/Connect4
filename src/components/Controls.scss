@@ -1,0 +1,44 @@
+@use '../styles/variables' as *;
+
+// Controls block
+.controls {
+  display: flex;
+  gap: $spacing-xs;
+  margin-top: $spacing-md;
+  justify-content: left;
+
+  &__button {
+    background: $color-card;
+    border: 1px solid rgba(16, 36, 58, 0.06);
+    padding: $spacing-xs $spacing-sm;
+    border-radius: $radius-md;
+    cursor: pointer;
+    transition: transform $transition-fast, opacity $transition-fast;
+    font-size: 14px;
+
+    &:hover:not(:disabled) {
+      transform: translateY(-1px);
+    }
+
+    &:active:not(:disabled) {
+      transform: translateY(0);
+    }
+
+    &:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+  }
+
+  // Mobile
+  @media (max-width: $breakpoint-mobile) {
+    margin-top: $spacing-sm;
+    gap: $spacing-xs;
+
+    &__button {
+      flex: 1;
+      padding: 10px $spacing-sm;
+      font-size: 13px;
+    }
+  }
+}
